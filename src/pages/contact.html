@@ -1,0 +1,125 @@
+<!-- TITLE: Contact & Request a Quote — Nuvio -->
+<!-- DESCRIPTION: Get in touch with Nuvio or request a quote for custom software, consulting, or AI integration work. -->
+<!-- NAV: contact -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contact</h1>
+            <p>Tell us about your workflow, timeline, and budget — we reply to every request personally.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-2" style="align-items:flex-start; grid-template-columns: 1fr 1.4fr; gap:40px;">
+                <div>
+                    <h2 class="mt-0">Get in touch</h2>
+                    <div class="contact-meta">
+                        <div class="contact-meta-item">
+                            <h4>Email</h4>
+                            <a href="mailto:hello@nuvioflow.com">hello@nuvioflow.com</a>
+                            <p class="hint" style="margin-top:4px; color:var(--color-ink-soft); font-size:0.85rem;">Placeholder address — update to your real inbox before launch.</p>
+                        </div>
+                        <div class="contact-meta-item">
+                            <h4>Phone</h4>
+                            <p style="margin:0;">[Add a phone number]</p>
+                        </div>
+                        <div class="contact-meta-item">
+                            <h4>Location</h4>
+                            <p style="margin:0;">[Add city / service area]</p>
+                        </div>
+                        <div class="contact-meta-item">
+                            <h4>Response time</h4>
+                            <p style="margin:0;">We reply to quote requests within one business day.</p>
+                        </div>
+                    </div>
+
+                    <div class="callout" style="margin-top:28px;">
+                        <p>
+                            Prefer email? Send project details straight to the address
+                            above — the form on this page reaches the same place.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="form-card" id="quote-form">
+                    <h2 class="mt-0">Request a Quote</h2>
+                    <p>Share a bit about the problem you're solving and we'll follow up with next steps.</p>
+
+                    <form id="quote-request-form" novalidate>
+                        <div class="honeypot-field" aria-hidden="true">
+                            <label for="website">Leave this field empty</label>
+                            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="name">Full name *</label>
+                                <input type="text" id="name" name="name" autocomplete="name" required />
+                            </div>
+                            <div class="form-field">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" autocomplete="email" required />
+                            </div>
+                            <div class="form-field">
+                                <label for="company">Company</label>
+                                <input type="text" id="company" name="company" autocomplete="organization" />
+                            </div>
+                            <div class="form-field">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" autocomplete="tel" />
+                            </div>
+                            <div class="form-field">
+                                <label for="industry">Industry</label>
+                                <select id="industry" name="industry">
+                                    <option value="">Select one</option>
+                                    <option value="Manufacturing / Production Line">Manufacturing / Production Line</option>
+                                    <option value="Warehousing / Logistics">Warehousing / Logistics</option>
+                                    <option value="Field Service / Maintenance">Field Service / Maintenance</option>
+                                    <option value="Distribution">Distribution</option>
+                                    <option value="Professional Services">Professional Services</option>
+                                    <option value="Retail / E-commerce">Retail / E-commerce</option>
+                                    <option value="Healthcare">Healthcare</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <label for="budget">Estimated budget</label>
+                                <select id="budget" name="budget">
+                                    <option value="">Not sure yet</option>
+                                    <option value="Under $10k">Under $10k</option>
+                                    <option value="$10k - $25k">$10k – $25k</option>
+                                    <option value="$25k - $75k">$25k – $75k</option>
+                                    <option value="$75k - $150k">$75k – $150k</option>
+                                    <option value="$150k+">$150k+</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <label for="timeline">Desired timeline</label>
+                                <select id="timeline" name="timeline">
+                                    <option value="">Not sure yet</option>
+                                    <option value="ASAP">ASAP</option>
+                                    <option value="Within 1 month">Within 1 month</option>
+                                    <option value="1-3 months">1–3 months</option>
+                                    <option value="3-6 months">3–6 months</option>
+                                    <option value="Just exploring">Just exploring</option>
+                                </select>
+                            </div>
+                            <div class="form-field full">
+                                <label for="message">Tell us about the project *</label>
+                                <span class="hint">What's the workflow, and what's currently getting in the way?</span>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                        </div>
+
+                        <label class="form-consent">
+                            <input type="checkbox" required />
+                            <span>I agree to be contacted about this request and have read the <a href="/privacy">Privacy Policy</a>.</span>
+                        </label>
+
+                        <button type="submit" class="btn btn-primary btn-block">Request a Quote</button>
+                        <div id="quote-form-status" class="form-status" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
